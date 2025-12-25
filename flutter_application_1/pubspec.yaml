@@ -1,0 +1,54 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5+1
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: "^0.13.1" 
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/se2.jpg
+    - assets/T-1.jpg
+    - assets/T-2.png
+    - assets/T-3.png
+    - assets/T-4.png
+    - assets/T-5.L.png
+    - assets/T-5D.png
+    - assets/B-1.D.png
+    - assets/B-1.png
+    - assets/gp1.png
+    - assets/gp2.png
+    - assets/gp3.png
+    - assets/gp4.png
+    - assets/gp5.png
+    - assets/gp6.png
+    - assets/MT.png
+    - assets/BT.png
+    - assets/GT.png
+    - assets/LOGO.png
+
+
+  fonts:
+    - family: Birds of Paradise
+      fonts:
+        - asset: assets/font/Birds of Paradise ∏ PERSONAL USE ONLY.ttf
+
+
+flutter_icons:
+  image_path: "assets/LOGO.png" 
+  android: true 
+  ios: true
